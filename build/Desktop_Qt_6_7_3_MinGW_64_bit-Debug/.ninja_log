@@ -1,0 +1,20 @@
+# ninja log v6
+124	739	7814854842183417	C:/Users/xfour info/OneDrive - ESPRIT/Desktop/projet c++/sponsor/build/Desktop_Qt_6_7_3_MinGW_64_bit-Debug/sponsor_autogen/mocs_compilation.cpp	49a2468bccf33ee1
+24	107	7814865741129156	C:/Users/xfour info/OneDrive - ESPRIT/Desktop/projet c++/sponsor/build/Desktop_Qt_6_7_3_MinGW_64_bit-Debug/CMakeFiles/cmake.verify_globs	4885a0c697608244
+750	3279	7814854843067826	CMakeFiles/sponsor.dir/mainwindow.cpp.obj	e7b98fdfc29d8713
+124	739	7814854842183417	C:/Users/xfour info/OneDrive - ESPRIT/Desktop/projet c++/sponsor/build/Desktop_Qt_6_7_3_MinGW_64_bit-Debug/sponsor_autogen/timestamp	49a2468bccf33ee1
+747	2828	7814854843067826	CMakeFiles/sponsor.dir/main.cpp.obj	3b03596619ea6d9
+124	739	7814854842183417	sponsor_autogen/timestamp	49a2468bccf33ee1
+124	739	7814854842183417	sponsor_autogen/mocs_compilation.cpp	49a2468bccf33ee1
+744	2796	7814854843042205	CMakeFiles/sponsor.dir/sponsor_autogen/mocs_compilation.cpp.obj	82c032b6aab2974e
+3279	3809	7814854868391228	sponsor.exe	652d5c8657d3a75c
+107	994	7814865749329814	build.ninja	3ee5a376e4d2b728
+22	111	7814865750642395	C:/Users/xfour info/OneDrive - ESPRIT/Desktop/projet c++/sponsor/build/Desktop_Qt_6_7_3_MinGW_64_bit-Debug/CMakeFiles/cmake.verify_globs	4885a0c697608244
+119	638	7814865756136120	sponsor_autogen/timestamp	49a2468bccf33ee1
+119	638	7814865756136120	sponsor_autogen/mocs_compilation.cpp	49a2468bccf33ee1
+119	638	7814865756136120	C:/Users/xfour info/OneDrive - ESPRIT/Desktop/projet c++/sponsor/build/Desktop_Qt_6_7_3_MinGW_64_bit-Debug/sponsor_autogen/timestamp	49a2468bccf33ee1
+119	638	7814865756136120	C:/Users/xfour info/OneDrive - ESPRIT/Desktop/projet c++/sponsor/build/Desktop_Qt_6_7_3_MinGW_64_bit-Debug/sponsor_autogen/mocs_compilation.cpp	49a2468bccf33ee1
+642	2805	7814865756871925	CMakeFiles/sponsor.dir/main.cpp.obj	3b03596619ea6d9
+639	2820	7814865756850361	CMakeFiles/sponsor.dir/sponsor_autogen/mocs_compilation.cpp.obj	82c032b6aab2974e
+645	3395	7814865756903755	CMakeFiles/sponsor.dir/mainwindow.cpp.obj	e7b98fdfc29d8713
+3395	3612	7814865784408676	sponsor.exe	652d5c8657d3a75c
